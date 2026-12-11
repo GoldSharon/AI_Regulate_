@@ -1,0 +1,35 @@
+[
+  {
+    "id":"rbi-refunds", "regulator":"RBI", "filename":"rbi-refunds.pdf",
+    "title":"Refunds & onboarding data", "edition":"01", "colour":"#18594E",
+    "intro":"A fictional change to failed-transfer handling and onboarding data use.",
+    "sections":["Refund timing and data use", "Customer tracking"],
+    "clauses":[
+      {"page":1,"clause":"1.1","quote":"Payment operations must refund failed transfers within 2 business days without a complaint.","title":"Refund without a complaint","rule_id":"HB-RBI-01","categories":["Payments","Customer protection"],"actor":"Payment operations","deadline":"within 2 business days","control":"conflict","action":"Remove the complaint prerequisite and set the Refund Desk target to 2 business days."},
+      {"page":1,"clause":"1.2","quote":"Onboarding staff may use customer ID and email only for customer onboarding.","title":"Limit onboarding data use","rule_id":"HB-RBI-02","categories":["Data governance","Information security"],"actor":"Onboarding staff","control":"supports"},
+      {"page":2,"clause":"2.1","quote":"Payment operations must give customers a tracking reference when opening a refund case.","title":"Give customers a refund reference","rule_id":"HB-RBI-03","categories":["Customer protection","Payments"],"subcategory":"Case tracking","owner":"Payments operations","actor":"Payment operations","deadline":"when opening a refund case","control":"unknown","intent":"create","action":"Add a reference to the case-opening receipt and provide a sample from the revised workflow."}
+    ]
+  },
+  {
+    "id":"sebi-confirmations", "regulator":"SEBI", "filename":"sebi-confirmations.pdf",
+    "title":"Trade confirmations", "edition":"02", "colour":"#344D79",
+    "intro":"A fictional change to broker notifications and the weekly duplicate digest.",
+    "sections":["Confirmations and permitted uses", "Withdrawal of a duplicate report"],
+    "clauses":[
+      {"page":1,"clause":"1.1","quote":"Broker operations must send trade confirmations by the next business day.","title":"Shorten the confirmation window","rule_id":"HB-SEBI-01","categories":["Market operations","Customer protection"],"actor":"Broker operations","deadline":"by the next business day","control":"conflict","action":"Change the Confirmation Queue delivery target and verify a sample dispatch."},
+      {"page":1,"clause":"1.2","quote":"Broker operations may use account references and email only for trade confirmation.","title":"Limit trade notification data use","rule_id":"HB-SEBI-02","categories":["Data governance","Market operations"],"actor":"Broker operations","control":"supports"},
+      {"page":2,"clause":"2.1","quote":"Broker operations must stop issuing the separate weekly duplicate confirmation digest.","title":"Retire the duplicate digest","rule_id":"HB-SEBI-03","categories":["Market operations"],"actor":"Broker operations","control":"conflict","intent":"retire","action":"Disable the weekly duplicate digest schedule; preserve ordinary trade confirmations."}
+    ]
+  },
+  {
+    "id":"irdai-claims", "regulator":"IRDAI", "filename":"irdai-claims.pdf",
+    "title":"Claim intake & access", "edition":"03", "colour":"#785130",
+    "intro":"A fictional update to claim identification, intake timing and access to notes.",
+    "sections":["Identification and acknowledgment", "Access to claim notes"],
+    "clauses":[
+      {"page":1,"clause":"1.1","quote":"Claims staff may use the policy number only for claim identification.","title":"Limit claim identification data","rule_id":"HB-IRDAI-01","categories":["Data governance","Claims"],"actor":"Claims staff","control":"supports"},
+      {"page":1,"clause":"1.2","quote":"Claims staff must acknowledge a new claim within 1 business day of receipt.","title":"Align the claims queue with policy","rule_id":"HB-IRDAI-02","categories":["Claims","Customer protection"],"actor":"Claims staff","deadline":"within 1 business day of receipt","control":"conflict","action":"Change the Claims Queue target from 3 business days to 1 and check a sample receipt."},
+      {"page":2,"clause":"2.1","quote":"Claims staff must restrict access to claim notes to assigned handlers.","title":"Verify access to claim notes","rule_id":"HB-IRDAI-03","categories":["Information security","Claims"],"actor":"Claims staff","control":"unknown","action":"Request a role configuration and an access review showing who can see claim notes."}
+    ]
+  }
+]

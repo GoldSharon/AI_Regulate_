@@ -1,0 +1,12 @@
+regulator,table,field,purpose
+RBI,customer_profiles,customer_id,Customer onboarding
+RBI,customer_profiles,email,Customer onboarding
+RBI,customer_profiles,contact_list,Customer onboarding
+RBI,customer_profiles,biometric_template,Identity verification
+SEBI,broker_alerts,account_ref,Trade confirmation
+SEBI,broker_alerts,email,Promotional outreach
+SEBI,broker_alerts,tax_identifier,Trade confirmation
+SEBI,broker_alerts,campaign_code,Promotional outreach
+IRDAI,claim_intake,policy_number,Claim identification
+IRDAI,claim_intake,diagnosis_notes,Claim assessment
+IRDAI,claim_intake,beneficiary_phone,Claim notifications

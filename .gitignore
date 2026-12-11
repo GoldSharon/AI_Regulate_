@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+.state/
+.deepeval/
+__pycache__/
+.pytest_cache/
+*.pyc
+ui/node_modules/
+ui/dist/

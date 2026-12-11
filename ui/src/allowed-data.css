@@ -1,0 +1,117 @@
+.adu {
+  --adu-accent: #306863;
+  --adu-soft: #eef5f2;
+  --adu-pad: clamp(16px, 2.4vw, 30px);
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.adu-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(160px, 205px);
+  align-items: center;
+  gap: var(--adu-pad);
+  padding: var(--adu-pad);
+  background: linear-gradient(110deg, #ecf4f0, #fbfdfc 75%);
+  border: 1px solid #c4d7d0;
+  border-top: 3px solid var(--adu-accent);
+  border-radius: 12px;
+}
+.adu-archived {
+  --adu-accent: #80562f;
+  background: #faf5ed;
+  border-color: #dbcbb4;
+  border-top-color: var(--adu-accent);
+}
+.adu-imprint, .adu-caption {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--adu-accent);
+  font: 650 11px/1.5 ui-monospace, Consolas, monospace;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.adu-cover h2 { margin: 8px 0 5px; font: 600 clamp(25px, 2.4vw, 36px)/1.15 Georgia, serif; letter-spacing: -.035em; }
+.adu-cover-main > p, .adu-heading p, .adu-note, .adu-quiet, .adu small { color: var(--muted); }
+.adu-cover-main > p { max-width: 66ch; }
+.adu-edition { display: grid; gap: 8px; }
+.adu-totals, .adu-read-fields { display: flex; flex-wrap: wrap; gap: 8px 26px; margin: 16px 0 0; }
+.adu-totals > div { display: flex; flex-direction: row-reverse; align-items: baseline; gap: 5px; }
+.adu-totals dt, .adu-read-fields dt { color: var(--muted); font-size: 12px; }
+.adu-totals dd { font-size: 18px; font-weight: 680; font-variant-numeric: tabular-nums; }
+.adu-nav, .adu-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.adu-nav { gap: 4px; border-bottom: 1px solid var(--line); }
+.adu-nav button { display: inline-flex; align-items: center; gap: 7px; padding: 10px 14px; min-height: 42px; color: var(--muted); font-size: 14px; font-weight: 650; border-bottom: 3px solid transparent; }
+.adu-nav button[aria-current] { border-color: var(--adu-accent); color: #24534f; }
+.adu-nav button:hover { background: #eaf0ef; }
+.adu-nav button span { padding: 0 7px; border-radius: 5px; background: #e1e9e8; color: #385552; font-size: 12px; }
+.adu-panel { min-width: 0; padding: var(--adu-pad); }
+.adu-heading { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; }
+.adu-heading > div { flex: 1 1 260px; }
+.adu-heading h3 { font-size: 21px; }
+.adu-heading p { margin-top: 5px; max-width: 73ch; font-size: 14px; }
+.adu-columns { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) minmax(0, .9fr) 18px; align-items: center; gap: 8px 18px; padding: 13px 10px; }
+.adu-labels { border-block: 1px solid var(--line); background: #f7f9f9; color: var(--muted); font-size: 12px; font-weight: 600; }
+.adu-record, .adu-draft, .adu-decision, .adu-scan-row { border-bottom: 1px solid var(--line); }
+.adu-record > summary, .adu-draft > summary { cursor: pointer; list-style: none; }
+.adu-record > summary::-webkit-details-marker, .adu-draft > summary::-webkit-details-marker { display: none; }
+.adu-record > summary:hover, .adu-draft > summary:hover { background: #f5f8f7; }
+.adu-record[open] > summary > svg, .adu-draft[open] > summary > svg { transform: rotate(180deg); }
+.adu-identifier { display: grid; gap: 2px; }
+.adu-identifier strong { font: 650 15px/1.45 ui-monospace, Consolas, monospace; }
+.adu-identifier code { font-size: 12px; color: var(--muted); }
+.adu-mobile-label { display: none; }
+.adu-pin-note { grid-column: 1 / -1; color: #81541c; font-size: 13px; }
+.adu-evidence { padding: 12px 16px; border-left: 3px solid #789b91; background: var(--adu-soft); }
+.adu-record > .adu-evidence { margin: 0 10px 14px; }
+.adu-evidence > strong { display: block; margin-top: 5px; }
+.adu-evidence blockquote { margin-top: 5px; max-width: 85ch; white-space: pre-wrap; }
+.adu-citations { border-top: 1px solid #cbdad5; margin-top: 12px; padding-top: 3px; }
+.adu-citations li { margin-top: 8px; font-size: 13px; }
+.adu-form { border: 1px solid #c8d7dc; border-radius: 9px; background: #f7fafb; padding: clamp(12px, 2vw, 22px); }
+.adu-form legend { font-size: 17px; font-weight: 650; }
+.adu-stack { display: grid; gap: 12px; }
+.adu-form legend + p { padding-top: 5px; }
+.adu-form .adu-evidence, .adu-review .adu-evidence { font-size: 14px; }
+.adu-inputs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.adu .field { min-width: 0; }
+.adu-inline { justify-self: start; min-height: 32px; text-align: left; }
+.adu-note, .adu-quiet { font-size: 14px; }
+.adu-warning { padding: 9px 12px; border-left: 3px solid #b18044; background: #faf2e1; color: #6d4a21; font-size: 14px; }
+.adu-panel > .adu-caption { margin: 22px 0 4px; color: var(--muted); }
+.adu-quiet { padding: 9px 0; }
+.adu-draft > summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 6px; }
+.adu-draft > summary > svg { flex: none; }
+.adu-draft summary p, .adu-decision > p, .adu-scan-row > p { margin-top: 5px; }
+.adu-review { display: grid; gap: 12px; padding: 4px 6px 16px; }
+.adu-read-fields { margin: 0; }
+.adu-decision, .adu-scan-row { padding: 14px 0; }
+.adu-scan-policies > summary { cursor: pointer; padding: 7px 0; width: fit-content; color: var(--blue); font-size: 14px; font-weight: 600; }
+@media (max-width: 700px) {
+  .adu-cover { grid-template-columns: 1fr; }
+  .adu-edition { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+  .adu-columns { gap: 8px; }
+}
+@media (max-width: 560px) {
+  .reg-workspace-nav.adu-workspace-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+  .reg-workspace-nav.adu-workspace-nav a { min-height: 40px; gap: 5px; padding: 6px 8px; font-size: 13px; }
+  .adu { gap: 12px; }
+  .adu-nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
+  .adu-nav button { justify-content: center; padding: 8px 2px; gap: 4px; font-size: 13px; }
+  .adu-nav button > svg { display: none; }
+  .adu-labels { display: none; }
+  .adu-ledger { border-top: 1px solid var(--line); }
+  .adu-record > summary { grid-template-columns: minmax(0, 1fr) 18px; padding: 14px 2px; }
+  .adu-record > summary > span { grid-column: 1; }
+  .adu-record > summary > svg { grid-column: 2; grid-row: 1; }
+  .adu-mobile-label { display: inline; margin-right: 6px; }
+  .adu-record .adu-evidence { margin-inline: 0; }
+  .adu-inputs { grid-template-columns: 1fr; }
+  .adu-totals { gap: 6px 15px; }
+}
+@media (max-width: 380px) {
+  .reg-workspace-nav.adu-workspace-nav a > svg { display: none; }
+  .adu-edition { grid-template-columns: 1fr; }
+}

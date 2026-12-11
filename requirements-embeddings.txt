@@ -1,0 +1,1 @@
+# Azure embeddings use httpx and psycopg from requirements.txt; no model download or extra wheels.

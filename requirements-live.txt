@@ -1,0 +1,5 @@
+# Azure answer evaluation; installed automatically by start.sh --azure.
+# Set CLAUSEWORK_LIVE_EVAL=0 to opt out of the additional model calls.
+openai==2.26.0
+ragas==0.4.4
+deepeval==4.3.6

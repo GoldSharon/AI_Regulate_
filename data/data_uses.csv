@@ -1,0 +1,6 @@
+table,field,purpose,rule_id
+customer_profiles,customer_id,Customer onboarding,HB-RBI-02
+customer_profiles,email,Customer onboarding,HB-RBI-02
+broker_alerts,account_ref,Trade confirmation,HB-SEBI-02
+broker_alerts,email,Trade confirmation,HB-SEBI-02
+claim_intake,policy_number,Claim identification,HB-IRDAI-01

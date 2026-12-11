@@ -1,0 +1,9 @@
+id,category,subcategory,title,regulator,text,version,owner
+HB-RBI-01,Payments,Failed transfers,Failed transfer refunds,RBI,Payment operations must refund failed transfers within 5 business days after a complaint.,1,Payments operations
+HB-RBI-02,Data governance,Purpose limitation,Onboarding identifiers,RBI,Onboarding staff may use customer ID and email only for customer onboarding.,1,Customer onboarding
+HB-SEBI-01,Market operations,Trade reporting,Trade confirmation timing,SEBI,Broker operations must send trade confirmations by the third business day.,1,Broker operations
+HB-SEBI-02,Data governance,Purpose limitation,Trade notification identifiers,SEBI,Broker operations may use account references and email only for trade confirmation.,1,Broker operations
+HB-SEBI-03,Market operations,Client communications,Weekly duplicate confirmation digest,SEBI,Broker operations must issue the separate weekly duplicate confirmation digest.,1,Broker operations
+HB-IRDAI-01,Data governance,Purpose limitation,Claim identification,IRDAI,Claims staff may use the policy number only for claim identification.,1,Claims intake
+HB-IRDAI-02,Claims,Intake timing,Claim acknowledgment timing,IRDAI,Claims staff must acknowledge a new claim within 1 business day of receipt.,1,Claims intake
+HB-IRDAI-03,Information security,Access control,Claim note access,IRDAI,Claims staff must restrict access to claim notes to assigned handlers.,1,Claims security

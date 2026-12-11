@@ -1,0 +1,8 @@
+id,rule_id,system,evidence,owner
+CTL-RBI-01,HB-RBI-01,Refund Desk,Demo queue opens only after a complaint and allows 5 business days to refund.,Payments operations
+CTL-RBI-02,HB-RBI-02,Onboarding Vault,Demo access profile binds customer ID and email to the customer onboarding purpose only.,Customer onboarding
+CTL-SEBI-01,HB-SEBI-01,Confirmation Queue,Demo delivery target is the third business day after a trade.,Broker operations
+CTL-SEBI-02,HB-SEBI-02,Confirmation Relay,Demo allowlist binds account references and email to trade confirmation only.,Broker operations
+CTL-SEBI-03,HB-SEBI-03,Digest Scheduler,Demo schedule issues a separate duplicate confirmation digest every Friday.,Broker operations
+CTL-IRDAI-01,HB-IRDAI-01,Claims Registry,Demo lookup permits policy number access only for claim identification.,Claims intake
+CTL-IRDAI-02,HB-IRDAI-02,Claims Queue,Demo queue permits 3 business days from receipt before sending an acknowledgment.,Claims intake
